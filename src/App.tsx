@@ -1,7 +1,6 @@
 import React from 'react'
 import Header from '@/components/custom/Header'
 import Hero from './components/custom/Hero'
-import { Feather } from 'lucide-react'
 import Features from './components/custom/Features'
 import Testimonial from './components/custom/Testimonial'
 import CallToAction from './components/custom/CallToAction'
@@ -12,10 +11,10 @@ function App() {
     <div className="min-h-screen bg-background ">
       <Header />
       {/* <Hero/> */}
-      <Features/>
-      <Testimonial/>
-      <CallToAction/>
-      <Footer/>
+      <Features />
+      <Testimonial />
+      <CallToAction />
+      <Footer />
     </div>
   )
 }
